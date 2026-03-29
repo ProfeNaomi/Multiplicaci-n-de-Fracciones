@@ -1,0 +1,5 @@
+{
+  "name": "Visualizador de Multiplicación de Fracciones",
+  "description": "Una aplicación interactiva para visualizar la multiplicación de fracciones usando el modelo de área.",
+  "requestFramePermissions": []
+}
